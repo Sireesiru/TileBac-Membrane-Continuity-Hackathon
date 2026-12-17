@@ -1,0 +1,11 @@
+model,medium,continuous,total,percent
+YOLO26,R2A,43,47,91.49
+YOLO26,MOPS-glucose,3,10,30.0
+YOLOv11,R2A,39,47,82.98
+YOLOv11,MOPS-glucose,1,10,10.0
+U-Net,R2A,47,47,100.0
+U-Net,MOPS-glucose,8,10,80.0
+Detectron2,R2A,43,47,91.49
+Detectron2,MOPS-glucose,6,10,60.0
+SAM3,R2A,46,47,97.87
+SAM3,MOPS-glucose,10,10,100.0
